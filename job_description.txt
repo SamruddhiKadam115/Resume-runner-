@@ -1,0 +1,3 @@
+We are looking for a Data Scientist with experience in Python, Machine Learning, SQL, and Deep Learning. 
+Experience with NLP and TensorFlow is a plus.
+
